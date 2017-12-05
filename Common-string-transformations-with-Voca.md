@@ -1,6 +1,6 @@
 These string transformations are imported from [Voca](https://vocajs.com) and available as a common modifier to every languages supported by the library:
 
-| method name    | input             | output              | See also                                    |
+| Method name    | Input             | Output              | See also                                    |
 |----------------|-------------------|---------------------|---------------------------------------------|
 |`v.camelCase`   | bird flight       | birdFlight          | [more...](https://vocajs.com/#camelCase)    |
 |`v.capitalize`  | apple             | Apple               | [more...](https://vocajs.com/#capitalize)   |
