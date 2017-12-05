@@ -4,7 +4,7 @@
 
 **[English](English-grammar)**
 
-### Some usecases for the library
+### Usecases
 
 **[Generating fake data](Generating-fake-data-with-Faker.js)**
 
