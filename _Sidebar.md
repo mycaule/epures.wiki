@@ -3,5 +3,5 @@
 ### [English](English-grammar)
 
 ## Some usecases for the library
-### [Generating fake data with Faker.js](Generating-fake-data-with-Faker.js)
-### [Common string transformations with Voca](Common-string-transformations-with-Voca)
+### [Generating fake data](Generating-fake-data-with-Faker.js)
+### [String transformations](Common-string-transformations-with-Voca)
