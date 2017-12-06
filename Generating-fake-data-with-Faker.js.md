@@ -5,13 +5,9 @@ That way you can generate a dataset for an NLP corpus.
 ```
 const faker = require('faker/locale/en')
 
-function * nameMaker(n, fn) {
-  for (let i = n; i > 0; --i) {
-    yield fn()
-  }
-}
+const getSamples = epures.generators.getSamples
 
-const adjectives = [...nameMaker(20, faker.company.bsAdjective)]
+const adjectives = getSamples(20, faker.company.bsAdjective)
 
 console.log(adjectives)
 // [strategic, seamless, front-end, B2B, world-class, clicks-and-mortar, user-centric, scalable, rich, rich, sticky, bricks-and-clicks, revolutionary, extensible, ubiquitous, revolutionary, e-business, synergistic, cross-platform, B2B]
@@ -20,7 +16,7 @@ console.log(adjectives)
 See [/samples](/samples/faker-data.js) for example runnable code.
 
 ```text
-console.log([...nameMaker(20, () => grammar.flatten('#origin#'))])
+console.log(getSamples(20, () => grammar.flatten('#origin#')))
 //[ 'You can try our compelling repurpose portals with a cross-platform zero defect moratorium.',
     'You can try our 24/7 revolutionize paradigms with an user-friendly multi-state firmware.',
     'You can try our end-to-end whiteboard channels with a reactive tangible project.',
